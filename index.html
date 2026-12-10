@@ -37,6 +37,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15p
 /* Querformat: Inhalt höchstens 4:3, mittig */
 @media (orientation:landscape) and (min-width:1100px){.wrap{max-width:calc((100vh - 40px) * 4 / 3)}}
 header{display:grid;gap:14px}
+.homelink{display:inline-flex;align-items:center;gap:6px;margin-bottom:8px;font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600;color:var(--muted);text-decoration:none}
+.homelink:hover{color:inherit;text-decoration:underline}
+.ttl .homelink svg{width:14px;height:14px;flex:none;display:block}
 .eyebrow{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--muted);font-weight:600}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,46px);line-height:1;margin:0;text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
 .lead{color:var(--muted);margin:0;max-width:68ch}
@@ -228,6 +231,7 @@ th.n{text-align:right}
   <div class="main" id="board">
     <section class="card-x hd" data-card="title">
       <div class="ttl">
+        <a class="homelink" href="https://svenniew.github.io/" target="_blank" rel="noopener" title="Alle Werkzeuge (neuer Tab)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 8 3l5.5 4.5"/><path d="M4 6.5V13h3V9.5h2V13h3V6.5"/></svg>Alle Werkzeuge</a>
         <div class="eyebrow">Portfolioanalyse · Marktanteil × Marktwachstum</div>
         <h1>Portfolio-Blasen</h1>
       </div>
